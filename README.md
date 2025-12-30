@@ -2,7 +2,7 @@
 
 **StaffSense** is a full-stack web application designed to predict employee attrition using Machine Learning. It provides an intuitive interface for HR professionals to upload employee datasets, identify key features driving attrition, and train predictive models without writing code.
 
-![Dashboard Preview](frontend/public/vite.svg) *Note: Add a screenshot of your dashboard here*
+![Dashboard Preview](frontend/public/vite.svg)
 
 ## 🚀 Features
 
